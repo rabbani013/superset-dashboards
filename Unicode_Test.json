@@ -1,0 +1,29 @@
+{
+  "certification_details": null,
+  "certified_by": null,
+  "changed_by": {
+    "first_name": "Superset",
+    "id": 1,
+    "last_name": "Admin"
+  },
+  "changed_by_name": "Superset Admin",
+  "changed_on_delta_humanized": "39 minutes ago",
+  "changed_on_utc": "2025-09-02T11:36:10.520488+0000",
+  "created_by": null,
+  "created_on_delta_humanized": "2 hours ago",
+  "css": null,
+  "dashboard_title": "Unicode Test",
+  "id": 11,
+  "is_managed_externally": false,
+  "json_metadata": "{\"chart_configuration\": {}, \"global_chart_configuration\": {\"scope\": {\"rootPath\": [\"ROOT_ID\"], \"excluded\": []}, \"chartsInScope\": [89]}, \"map_label_colors\": {\"\\u041f\\u043e\\u0434 \\u044e\\u0436\\u043d\\u043e \\u0434\": \"#1FA8C9\", \"Sarkan\\u0101s j\": \"#454E7C\", \"\\u0626\\u0627\\u06cb\\u06c7 \\u0628\\u0649\\u0631 \\u062c\": \"#5AC189\", \"P\\u0159\\u00edli\\u0161 \\u017elu\": \"#FF7F44\", \"Voix ambig\": \"#666666\", \"V ko\\u017eu\\u0161\\u010dku\": \"#E04355\", \"Ma la volp\": \"#FCC700\", \"\\u0632\\u06c6\\u06be\\u0631\\u06d5\\u06af\\u06c8\\u0644 \\u0626\": \"#A868B7\", \"\\u0421\\u044a\\u0435\\u0448\\u044c \\u0435\\u0449\\u0451\": \"#3CCCCB\", \"Egy h\\u0171tlen\": \"#A38F79\", \"See v\\u00e4ike\": \"#8FD3E4\", \"Pa\\u2019s wijze\": \"#A1A6BD\", \"Pijamal\\u0131 h\": \"#ACE1C4\", \"\\u00c1rv\\u00edzt\\u0171r\\u0151\": \"#FEC0A1\", \"A ligeira\": \"#B2B2B2\", \"\\u0e40\\u0e1b\\u0e47\\u0e19\\u0e21\\u0e19\\u0e38\\u0e29\\u0e22\\u0e4c\": \"#EFA1AA\", \"\\u0398\\u03ad\\u03bb\\u03b5\\u03b9 \\u03b1\\u03c1\\u03b5\\u03c4\": \"#FDE380\", \"El veloz m\": \"#D3B3DA\", \"\\u05d3\\u05d2 \\u05e1\\u05e7\\u05e8\\u05df \\u05e9\\u05d8\": \"#9EE5E5\", \"En god sti\": \"#D1C6BC\", \"A r\\u00e1pida r\": \"#454E7C\", \"E\\u0125o\\u015dan\\u011do \\u0109\": \"#5AC189\", \"Saya lihat\": \"#FF7F44\", \"\\u010ce\\u0161\\u0107e ce\\u0111e\": \"#666666\", \"\\u3044\\u308d\\u306f\\u306b\\u307b\\u3078\\u3068 \\u3061\\u308a\": \"#E04355\", \"\\ub2e4\\ub78c\\uc950 \\ud5cc \\uccc7\\ubc14\\ud034\\uc5d0\": \"#FCC700\", \"Agera vulp\": \"#A868B7\", \"K\\u0155de\\u013e \\u0161\\u0165as\": \"#3CCCCB\", \"Flygande b\": \"#A38F79\", \"Pchn\\u0105\\u0107 w t\": \"#8FD3E4\", \"\\u4e2d\\u56fd\\u667a\\u9020\\uff0c\\u6167\\u53ca\\u5168\\u7403\": \"#A1A6BD\", \"Zw\\u00f6lf Boxk\": \"#ACE1C4\", \"Portez ce\": \"#FEC0A1\", \"Viekas ket\": \"#B2B2B2\", \"Zebras cao\": \"#EFA1AA\", \"Franz jagt\": \"#FDE380\", \"\\u0427\\u0435\\u0448\\u045b\\u0435 \\u0446e\\u0452\\u0435\": \"#D3B3DA\", \"\\u5fae\\u98a8\\u8fce\\u5ba2\\uff0c\\u8edf\\u8a9e\\u4f34\\u8336\": \"#9EE5E5\", \"Quizdeltag\": \"#D1C6BC\"}, \"timed_refresh_immune_slices\": [], \"expanded_slices\": {}, \"refresh_frequency\": 0, \"color_scheme\": \"\", \"label_colors\": {}, \"shared_label_colors\": [], \"color_scheme_domain\": [], \"cross_filters_enabled\": true}",
+  "owners": [],
+  "position_json": "{\"CHART-Hkx6154FEm\": {\"children\": [], \"id\": \"CHART-Hkx6154FEm\", \"meta\": {\"chartId\": 89, \"height\": 30, \"sliceName\": \"slice 1\", \"width\": 4, \"uuid\": \"609e26d8-8e1e-4097-9751-931708e24ee4\"}, \"type\": \"CHART\"}, \"GRID_ID\": {\"children\": [\"ROW-SyT19EFEQ\"], \"id\": \"GRID_ID\", \"type\": \"GRID\"}, \"ROOT_ID\": {\"children\": [\"GRID_ID\"], \"id\": \"ROOT_ID\", \"type\": \"ROOT\"}, \"ROW-SyT19EFEQ\": {\"children\": [\"CHART-Hkx6154FEm\"], \"id\": \"ROW-SyT19EFEQ\", \"meta\": {\"background\": \"BACKGROUND_TRANSPARENT\"}, \"type\": \"ROW\"}, \"DASHBOARD_VERSION_KEY\": \"v2\"}",
+  "published": true,
+  "roles": [],
+  "slug": "unicode-test",
+  "status": "published",
+  "tags": [],
+  "thumbnail_url": "/api/v1/dashboard/11/thumbnail/d6f3115cabef7c8e17fe292b0bb94311/",
+  "url": "/superset/dashboard/unicode-test/",
+  "uuid": "6b2de44e-7db1-4264-bfc1-ac3c00d42fad"
+}
